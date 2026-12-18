@@ -1,0 +1,50 @@
+{
+ "note": "Smaller hand checks of Savant links (random, seed 2026, first 12) for Water Resources and Health; judged on title, agency and amount.",
+ "water": {
+  "sample": 12,
+  "correct": 12,
+  "wrong": 0,
+  "unsure": 0,
+  "comments": {
+   "3": "Lot B Azare-Jere pipeline irrigation: same line, amount fell from ₦80M to ₦469,921",
+   "12": "Generic outstanding liabilities line, same agency"
+  }
+ },
+ "health": {
+  "sample": 12,
+  "correct": 9,
+  "wrong": 2,
+  "unsure": 1,
+  "comments": {
+   "7": "Generic 'procurement of medical equipment': Federal Teaching Hospital Gombe linked to Ministry HQ, wrong",
+   "8": "TB centre Saye lab equipment vs PCR lab construction at the same centre: related, maybe a new project",
+   "11": "Reagents line: Ministry HQ linked to Federal School of Medical Laboratory Jos, wrong"
+  }
+ },
+ "note2": "Agriculture and Education: random sample (seed 7, first 12) of Savant-sourced links, judged on title, agency and amount by the 17 Dec 20:40 executor.",
+ "agri": {
+  "sample": 12,
+  "correct": 7,
+  "wrong": 1,
+  "unsure": 4,
+  "comments": {
+   "1": "Youth post-harvest training: Ministry HQ (2021) vs Federal College of Produce Inspection (2022), identical title, agency differs",
+   "2": "Staff offices construction -> completion, generic title, same HQ",
+   "3": "VCD change agents: ARMTI vs HQ, identical title, agency differs",
+   "7": "2 tractors to Shabu community vs Agwada (both Kokona LGA): different beneficiary, wrong",
+   "10": "Maiduguri perimeter fence: Lake Chad Research Institute vs HQ, identical title"
+  }
+ },
+ "edu": {
+  "sample": 12,
+  "correct": 8,
+  "wrong": 1,
+  "unsure": 3,
+  "comments": {
+   "3": "Exam hall at GDSS Mafindi vs Manfindi Primary School, Jalingo: different school, wrong",
+   "7": "NLN Bayelsa branch: National Library (2021) vs FME HQ (2022)",
+   "10": "UNESCO host-country commitment vs wider UNESCO activities",
+   "12": "Consultancy vs construction for Communication and Media Studies dept"
+  }
+ }
+}

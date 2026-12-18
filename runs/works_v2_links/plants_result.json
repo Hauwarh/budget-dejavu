@@ -1,0 +1,227 @@
+[
+ {
+  "anchor": "B1846",
+  "plant": "T01",
+  "year": 2021,
+  "expected": "A1469",
+  "savant_raw": "A1469",
+  "after_checks": "A1469",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2139",
+  "plant": "T01",
+  "year": 2022,
+  "expected": "B1846",
+  "savant_raw": "B1846",
+  "after_checks": "B1846",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2424",
+  "plant": "T01",
+  "year": 2023,
+  "expected": "C2139",
+  "savant_raw": "C2139",
+  "after_checks": "C2139",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "B1847",
+  "plant": "T02",
+  "year": 2021,
+  "expected": "A1470",
+  "savant_raw": "A1470",
+  "after_checks": "A1470",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2140",
+  "plant": "T02",
+  "year": 2022,
+  "expected": "B1847",
+  "savant_raw": "B1847",
+  "after_checks": "B1847",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2141",
+  "plant": "T03",
+  "year": 2022,
+  "expected": "B1848",
+  "savant_raw": "B1848",
+  "after_checks": "B1848",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2425",
+  "plant": "T03",
+  "year": 2023,
+  "expected": "C2141",
+  "savant_raw": "C2141",
+  "after_checks": "C2141",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "B1849",
+  "plant": "T04",
+  "year": 2021,
+  "expected": "A1471",
+  "savant_raw": "A1471",
+  "after_checks": "A1471",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2142",
+  "plant": "T04",
+  "year": 2022,
+  "expected": "B1849",
+  "savant_raw": "B1849",
+  "after_checks": "B1849",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "B1850",
+  "plant": "T05",
+  "year": 2021,
+  "expected": "A1472",
+  "savant_raw": "A1472",
+  "after_checks": "A1472",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2143",
+  "plant": "T05",
+  "year": 2022,
+  "expected": "B1850",
+  "savant_raw": "B1850",
+  "after_checks": "B1850",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2426",
+  "plant": "T05",
+  "year": 2023,
+  "expected": "C2143",
+  "savant_raw": "C2143",
+  "after_checks": "C2143",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2144",
+  "plant": "T06",
+  "year": 2022,
+  "expected": "A1473",
+  "savant_raw": "A1473",
+  "after_checks": "A1473",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2427",
+  "plant": "T06",
+  "year": 2023,
+  "expected": "C2144",
+  "savant_raw": "C2144",
+  "after_checks": "C2144",
+  "verdict": "ok_weak"
+ },
+ {
+  "anchor": "B1851",
+  "plant": "T07",
+  "year": 2021,
+  "expected": "A1474",
+  "savant_raw": "A1474",
+  "after_checks": "A1474",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2145",
+  "plant": "T07",
+  "year": 2022,
+  "expected": "B1851",
+  "savant_raw": "B1851",
+  "after_checks": "B1851",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2146",
+  "plant": "T08",
+  "year": 2022,
+  "expected": "B1852",
+  "savant_raw": "B1852",
+  "after_checks": "B1852",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2428",
+  "plant": "T08",
+  "year": 2023,
+  "expected": "C2146",
+  "savant_raw": "C2146",
+  "after_checks": "C2146",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "B1853",
+  "plant": "T09",
+  "year": 2021,
+  "expected": "A1475",
+  "savant_raw": "A1475",
+  "after_checks": "A1475",
+  "verdict": "ok_weak"
+ },
+ {
+  "anchor": "C2147",
+  "plant": "T09",
+  "year": 2022,
+  "expected": "B1853",
+  "savant_raw": "B1853",
+  "after_checks": "B1853",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2429",
+  "plant": "T09",
+  "year": 2023,
+  "expected": "C2147",
+  "savant_raw": "C2147",
+  "after_checks": "C2147",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "B1854",
+  "plant": "T10",
+  "year": 2021,
+  "expected": "A1476",
+  "savant_raw": "A1476",
+  "after_checks": "A1476",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "D2430",
+  "plant": "T10",
+  "year": 2023,
+  "expected": "B1854",
+  "savant_raw": "B1854",
+  "after_checks": "B1854",
+  "verdict": "ok"
+ },
+ {
+  "anchor": "C2148",
+  "plant": "X01",
+  "year": 2022,
+  "expected": "NONE",
+  "savant_raw": "NONE",
+  "after_checks": "NONE",
+  "verdict": "none"
+ },
+ {
+  "anchor": "D2431",
+  "plant": "X02",
+  "year": 2023,
+  "expected": "NONE",
+  "savant_raw": "NONE",
+  "after_checks": "NONE",
+  "verdict": "none"
+ }
+]

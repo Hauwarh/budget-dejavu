@@ -1,0 +1,156 @@
+{
+ "precision_hand_check": {
+  "sample_kept": 40,
+  "correct": 34,
+  "wrong": 2,
+  "unsure": 4,
+  "precision_strict": 0.85,
+  "precision_lenient": 0.95
+ },
+ "rejected_hand_check": {
+  "sample_rejected": 20,
+  "correctly_rejected": 14,
+  "real_match_rejected": 3,
+  "unsure": 3
+ },
+ "planted_test": {
+  "note": "10 made-up projects renamed and recoded across years, plus 2 decoy projects with no real predecessor, hidden among the real Works lines. Test data only, never published.",
+  "plant_links": 23,
+  "decoy_anchors": 2,
+  "savant_raw_correct": 23,
+  "savant_after_checks_correct": 23,
+  "decoys_correctly_unlinked_after_checks": 2,
+  "baselines": {
+   "naive_same_code_or_title": {
+    "plant_links_correct": 1,
+    "decoys_correctly_unlinked": 2
+   },
+   "fuzzy_0.85": {
+    "plant_links_correct": 5,
+    "decoys_correctly_unlinked": 1
+   },
+   "fuzzy_0.75": {
+    "plant_links_correct": 11,
+    "decoys_correctly_unlinked": 0
+   }
+  }
+ },
+ "baselines_real_data": {
+  "our_links_works": 3210,
+  "naive_misses": 820,
+  "naive_would_split_projects": 681,
+  "fuzzy_0.85_misses_savant_links": 432,
+  "fuzzy_0.75_misses_savant_links": 312,
+  "fuzzy_0.85_extra_links": 301,
+  "fuzzy_0.75_extra_links": 698,
+  "note": "Naive = same ERGP code or identical normalised title. Every link the naive method misses has both a changed code and a changed title."
+ },
+ "per_ministry": {
+  "works": {
+   "name": "Works and Housing",
+   "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "records": 7874,
+   "projects": 4664,
+   "multi_year_projects": 1822,
+   "links": 3210,
+   "naive_misses": 820,
+   "naive_would_split": 681,
+   "savant_calls": 23,
+   "hand_check": {
+    "sample": 40,
+    "correct": 34,
+    "wrong": 2,
+    "unsure": 4
+   }
+  },
+  "water": {
+   "name": "Water Resources",
+   "years": [
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "records": 6234,
+   "projects": 3905,
+   "multi_year_projects": 1567,
+   "links": 2329,
+   "naive_misses": 268,
+   "naive_would_split": 248,
+   "savant_calls": 22,
+   "hand_check": {
+    "sample": 12,
+    "correct": 12,
+    "wrong": 0,
+    "unsure": 0
+   }
+  },
+  "health": {
+   "name": "Health",
+   "years": [
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "records": 4723,
+   "projects": 3023,
+   "multi_year_projects": 1198,
+   "links": 1700,
+   "naive_misses": 191,
+   "naive_would_split": 181,
+   "savant_calls": 16,
+   "hand_check": {
+    "sample": 12,
+    "correct": 9,
+    "wrong": 2,
+    "unsure": 1
+   }
+  },
+  "agri": {
+   "name": "Agriculture and Rural Development",
+   "years": [
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "records": 6666,
+   "projects": 5107,
+   "multi_year_projects": 1128,
+   "links": 1559,
+   "naive_misses": 423,
+   "naive_would_split": 396,
+   "savant_calls": 17,
+   "hand_check": {
+    "sample": 12,
+    "correct": 7,
+    "wrong": 1,
+    "unsure": 4
+   }
+  },
+  "edu": {
+   "name": "Education",
+   "years": [
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "records": 6803,
+   "projects": 5088,
+   "multi_year_projects": 1307,
+   "links": 1715,
+   "naive_misses": 387,
+   "naive_would_split": 344,
+   "savant_calls": 17,
+   "hand_check": {
+    "sample": 12,
+    "correct": 8,
+    "wrong": 1,
+    "unsure": 3
+   }
+  }
+ }
+}

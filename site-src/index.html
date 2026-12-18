@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget Déjà Vu</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E1B4B'/%3E%3Cpath d='M16 7.5a8.5 8.5 0 1 1-8 5.8' fill='none' stroke='%23F2B535' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M4.6 8.6l3.6.4-.4 3.6' fill='none' stroke='%23F2B535' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="top">
+  <a href="#" class="brand"><svg class="logo" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+      <path d="M16 7.5a8.5 8.5 0 1 1-8 5.8"/>
+      <path d="M4.6 8.6l3.6.4-.4 3.6"/>
+    </svg><span id="appName">Budget Déjà Vu</span></a>
+  <nav><a href="#">Explore</a><span class="sep">·</span><a href="#map">Map</a><span class="sep">·</span><a href="#how">Methods</a></nav>
+</header>
+<main id="app">
+  <section id="explore">
+    <div class="intro">
+      <h1>Which projects keep<br>coming back?</h1>
+      <p class="sub"><b id="nProjects">…</b> federal budget projects across five ministries, tracked across the 2020–2023 budgets.</p>
+      <p class="anynote"><b>Works for any country.</b> These 2020–2023 federal budgets are the first proof of concept, and the same open-source pipeline can run on any country’s, state’s or city’s multi-year budgets. <a href="#how">See how →</a></p>
+    </div>
+    <article class="spot" id="spot" hidden>
+      <h2 id="spotTitle">…</h2>
+      <div class="spot-amt" id="spotAmt"></div>
+      <div class="spot-chart" id="spotChart"></div>
+      <p class="spot-txt" id="spotTxt"></p>
+      <a class="spot-btn" id="spotBtn" href="#">See the full trail</a>
+    </article>
+    <div class="searchrow">
+      <input id="q" type="search" placeholder="Road, town, school or code" autocomplete="off" aria-label="Search projects">
+      <button id="fBtn" class="fbtn" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="fCount" class="fcount" hidden></span></button>
+    </div>
+    <div class="controls" id="filters" hidden>
+      <div class="row">
+        <label>Ministry<select id="fMin"><option value="">All ministries</option></select></label>
+        <label>State<select id="fState"><option value="">All states</option></select></label>
+        <label>Year<select id="fYear"><option value="">Any year</option><option>2020</option><option>2021</option><option>2022</option><option>2023</option></select></label>
+        <label>Status<select id="fStatus"><option value="">Any status</option><option value="ONGOING">Marked ONGOING</option><option value="NEW">Marked NEW</option></select></label>
+        <label>Sort by<select id="fSort"><option value="score">Most questions first</option><option value="peak">Largest allocation</option><option value="drop">Biggest fall</option><option value="years">Most years</option></select></label>
+      </div>
+      <div class="flabel">Flag (a question worth asking)</div>
+      <div id="flagChips" class="chips"></div>
+      <button id="fClear" class="clear" type="button">Clear filters</button>
+    </div>
+    <details class="mapbox" id="map">
+      <summary>Map: states <span class="muted">(tap one to filter; colour = flagged projects)</span></summary>
+      <div id="grid" class="grid"></div>
+    </details>
+    <div id="count" class="count"></div>
+    <div id="list" class="list"></div>
+    <button id="more" class="more">Show more</button>
+  </section>
+  <section id="project" hidden></section>
+  <section id="how" hidden></section>
+  <section id="limits" hidden></section>
+</main>
+<footer>
+  <p class="foot-note">A flag is a question, not an accusation. An allocation is not money spent.</p>
+  <p class="foot-src">Source: Budget Office of the Federation, published budget details 2020–2023. Built with SubQ Savant. <span id="gen"></span> <a href="#limits">Methods &amp; limits</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

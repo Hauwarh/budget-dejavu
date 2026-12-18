@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+
+# raw downloads and large caches
+*.pdf
+data/txt/
+data/embedding_cache/
+data/records*.jsonl
+data/records.csv
+data/projects_all.json
+runs/*_links/shard*.json*
+runs/*_links/part*.json*
+runs/*_links/old/
+
+# demo builds and backups
+demo/
+backup*/
+*.bak*
+
+# python
+__pycache__/
+*.pyc
+.venv/

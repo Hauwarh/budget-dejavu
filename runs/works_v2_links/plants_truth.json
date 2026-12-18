@@ -1,0 +1,212 @@
+{
+ "A1469": {
+  "plant": "T01",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "CONSTRUCTION OF ILESHA-OMUO-ISUA LINK ROAD IN EKITI STATE"
+ },
+ "B1846": {
+  "plant": "T01",
+  "year": 2021,
+  "expected_pred": "A1469",
+  "title": "CONSTRUCTION OF OMUO - ISUA LINK ROAD (ILESHA AXIS), EKITI STATE C/NO.7311"
+ },
+ "C2139": {
+  "plant": "T01",
+  "year": 2022,
+  "expected_pred": "B1846",
+  "title": "COMPLETION OF ILESHA-OMUO-ISUA ROAD IN EKITI STATE C/NO.7311"
+ },
+ "D2424": {
+  "plant": "T01",
+  "year": 2023,
+  "expected_pred": "C2139",
+  "title": "COMPLETION OF ILESHA - OMUO - ISUA ROAD IN EKITI STATE C/NO.7311"
+ },
+ "A1470": {
+  "plant": "T02",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "REHABILITATION OF GUMEL-MAIGATARI-BABURA ROAD IN JIGAWA STATE"
+ },
+ "B1847": {
+  "plant": "T02",
+  "year": 2021,
+  "expected_pred": "A1470",
+  "title": "REHAB. OF GUMEL - MAIGATARI - BABURA FEDERAL ROAD, JIGAWA STATE C/NO.7120"
+ },
+ "C2140": {
+  "plant": "T02",
+  "year": 2022,
+  "expected_pred": "B1847",
+  "title": "GUMEL-MAIGATARI-BABURA ROAD REHABILITATION (C/NO.7120) JIGAWA"
+ },
+ "B1848": {
+  "plant": "T03",
+  "year": 2021,
+  "expected_pred": null,
+  "title": "CONSTRUCTION OF BRIDGE ACROSS RIVER OKURA AT IDAH-ODOLU ROAD IN KOGI STATE"
+ },
+ "C2141": {
+  "plant": "T03",
+  "year": 2022,
+  "expected_pred": "B1848",
+  "title": "CONSTRUCTION OF OKURA RIVER BRIDGE ALONG IDAH - ODOLU ROAD, KOGI STATE"
+ },
+ "D2425": {
+  "plant": "T03",
+  "year": 2023,
+  "expected_pred": "C2141",
+  "title": "OKURA BRIDGE (IDAH-ODOLU ROAD) IN KOGI STATE C/NO.7402"
+ },
+ "A1471": {
+  "plant": "T04",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "INSTALLATION OF SOLAR STREET LIGHTS ON OTUKPO-UGBOKPO ROAD, BENUE STATE"
+ },
+ "B1849": {
+  "plant": "T04",
+  "year": 2021,
+  "expected_pred": "A1471",
+  "title": "SUPPLY AND INSTALLATION OF SOLAR POWERED STREETLIGHTS ALONG OTUKPO - UGBOKPO ROAD IN BENUE STATE"
+ },
+ "C2142": {
+  "plant": "T04",
+  "year": 2022,
+  "expected_pred": "B1849",
+  "title": "SOLAR STREETLIGHTING OF OTUKPO-UGBOKPO ROAD (BENUE)"
+ },
+ "A1472": {
+  "plant": "T05",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "DUALIZATION OF KAFIN HAUSA-HADEJIA ROAD SECTION I IN JIGAWA STATE"
+ },
+ "B1850": {
+  "plant": "T05",
+  "year": 2021,
+  "expected_pred": "A1472",
+  "title": "DUALISATION OF KAFIN-HAUSA - HADEJIA ROAD, SECTION 1 (CH0+000-CH32+000), JIGAWA STATE"
+ },
+ "C2143": {
+  "plant": "T05",
+  "year": 2022,
+  "expected_pred": "B1850",
+  "title": "DUALISATION OF KAFIN-HAUSA - HADEJIA ROAD SECTION 1 JIGAWA STATE C/NO.7255"
+ },
+ "D2426": {
+  "plant": "T05",
+  "year": 2023,
+  "expected_pred": "C2143",
+  "title": "DUALIZATION OF KAFIN HAUSA - HADEJIA ROAD SECTION I (JIGAWA) C/NO.7255"
+ },
+ "A1473": {
+  "plant": "T06",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "EROSION CONTROL WORKS ALONG UMUNEDE-ISSELE UKU ROAD IN DELTA STATE"
+ },
+ "C2144": {
+  "plant": "T06",
+  "year": 2022,
+  "expected_pred": "A1473",
+  "title": "EROSION CONTROL AND DRAINAGE WORKS ON UMUNEDE - ISSELE-UKU FEDERAL ROAD, DELTA STATE"
+ },
+ "D2427": {
+  "plant": "T06",
+  "year": 2023,
+  "expected_pred": "C2144",
+  "title": "UMUNEDE-ISSELE UKU ROAD EROSION CONTROL, DELTA STATE C/NO.7188"
+ },
+ "A1474": {
+  "plant": "T07",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "CONSTRUCTION OF ZURU-DABAI-RIBAH ROAD IN KEBBI STATE"
+ },
+ "B1851": {
+  "plant": "T07",
+  "year": 2021,
+  "expected_pred": "A1474",
+  "title": "CONSTRUCTION OF ZURU - DABAI - RIBAH ROAD (45KM) KEBBI STATE"
+ },
+ "C2145": {
+  "plant": "T07",
+  "year": 2022,
+  "expected_pred": "B1851",
+  "title": "CONSTRUCTION OF ZURU-DABAI-RIBAH-WASAGU ROAD IN KEBBI STATE C/NO.7333"
+ },
+ "B1852": {
+  "plant": "T08",
+  "year": 2021,
+  "expected_pred": null,
+  "title": "REHABILITATION OF FEDERAL SECRETARIAT ANNEX BUILDING, YENAGOA"
+ },
+ "C2146": {
+  "plant": "T08",
+  "year": 2022,
+  "expected_pred": "B1852",
+  "title": "RENOVATION OF FEDERAL SECRETARIAT ANNEX, YENAGOA, BAYELSA STATE"
+ },
+ "D2428": {
+  "plant": "T08",
+  "year": 2023,
+  "expected_pred": "C2146",
+  "title": "COMPLETION OF RENOVATION OF THE FEDERAL SECRETARIAT ANNEX COMPLEX IN YENAGOA"
+ },
+ "A1475": {
+  "plant": "T09",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "REHABILITATION OF IKOM-OBUDU-BECHEVE ROAD IN CROSS RIVER STATE"
+ },
+ "B1853": {
+  "plant": "T09",
+  "year": 2021,
+  "expected_pred": "A1475",
+  "title": "RECONSTRUCTION OF OBUDU-BECHEVE SECTION OF IKOM-OBUDU ROAD, CROSS RIVER STATE C/NO.7044"
+ },
+ "C2147": {
+  "plant": "T09",
+  "year": 2022,
+  "expected_pred": "B1853",
+  "title": "RECONSTRUCTION OF IKOM - OBUDU - BECHEVE ROAD IN CROSS RIVER STATE C/NO.7044"
+ },
+ "D2429": {
+  "plant": "T09",
+  "year": 2023,
+  "expected_pred": "C2147",
+  "title": "RECONSTRUCTION OF IKOM-OBUDU-BECHEVE ROAD, CROSS RIVER STATE C/NO.7044"
+ },
+ "A1476": {
+  "plant": "T10",
+  "year": 2020,
+  "expected_pred": null,
+  "title": "CONSTRUCTION OF GASHUA-YUSUFARI-KUMAGANNAM ROAD IN YOBE STATE"
+ },
+ "B1854": {
+  "plant": "T10",
+  "year": 2021,
+  "expected_pred": "A1476",
+  "title": "GASHUA - YUSUFARI - KUMAGANNAM ROAD CONSTRUCTION, YOBE STATE"
+ },
+ "D2430": {
+  "plant": "T10",
+  "year": 2023,
+  "expected_pred": "B1854",
+  "title": "CONSTRUCTION OF GASHUA-YUSUFARI-KUMAGANNAM ROAD (YOBE NORTH) C/NO.7270"
+ },
+ "C2148": {
+  "plant": "X01",
+  "year": 2022,
+  "expected_pred": null,
+  "title": "CONSTRUCTION OF ILESHA-OMUO-ISUA LINK ROAD PHASE II (ISUA-IFIRA SECTION) IN EKITI STATE"
+ },
+ "D2431": {
+  "plant": "X02",
+  "year": 2023,
+  "expected_pred": null,
+  "title": "DUALIZATION OF KAFIN HAUSA - HADEJIA ROAD SECTION II (CH32+000-CH71+500) IN JIGAWA STATE"
+ }
+}
