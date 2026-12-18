@@ -1,0 +1,12 @@
+{
+  "name": "budget-dejavu",
+  "private": true,
+  "description": "Budget Déjà Vu explorer: Nigerian federal budget projects across 2020–2023.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node -e \"require('fs').accessSync('public/index.html'); require('fs').accessSync('public/data/meta.json')\"",
+    "start": "node server.js"
+  }
+}

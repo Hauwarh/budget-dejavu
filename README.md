@@ -93,6 +93,14 @@ python3 -m http.server 8799 --directory site-src
 # then open http://localhost:8799/
 ```
 
+`public/` is the same explorer, byte for byte, served by the Node app used for hosting:
+
+```bash
+npm install
+npm start
+# serves public/ on port 3000, or $PORT
+```
+
 ## Run this on any country's budget
 
 1. **Get the documents.** Download several years of budget PDFs (or aid reports / procurement lists) from the official source, and turn them into text with `pdftotext -layout file.pdf` (Poppler). Put the `.txt` files in `data/txt/`, or point `BUDGET_TXT_DIR` at them.
@@ -116,6 +124,7 @@ python3 eval_retrieval_baseline.py         # retrieval baselines (embeddings nee
 
 | Path | What it is |
 |---|---|
+| `public/` | The same explorer, served by `server.js` (`npm start`) |
 | `site-src/` | The explorer and its verified data (`data/meta.json` holds the receipts) |
 | `parse.py` | PDF text → project lines (plain code, no AI) |
 | `savant_links2.py` | SubQ Savant cross-year linking, full ministry context in every call |
