@@ -2,7 +2,7 @@
 
 **Tracking 21,787 federal budget projects across Nigeria's 2020–2023 budgets with SubQ Savant, to flag patterns worth asking about. The open-source pipeline can be run on any country, state or city.**
 
-Live demo: (link added once live)
+Live demo: [https://budget-dejavu.apps.grok.bot](https://budget-dejavu.apps.grok.bot)
 
 > **A flag is a question with evidence, not an accusation. An allocation is not money spent.**
 > Budget Déjà Vu only reads what the official budget documents say. A flagged project may have a perfectly ordinary explanation, such as funding moving to another source.
