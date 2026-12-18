@@ -19,6 +19,10 @@ So if a journalist or citizen searches for a project by its code or its exact na
 - a project that disappears for a year and then comes back
 - a project whose allocation suddenly jumps
 
+### Who uses this
+
+Journalists, civic budget watchdogs (such as BudgIT or Tracka), lawmakers, and ordinary citizens can search any road, school, hospital, or state and get its 4-year funding trail with exact official PDF page receipts in seconds — instead of spending weeks digging through thousands of budget pages by hand. Because the pipeline is open source, reporters and researchers in any other country, state, or city can run it on their own government's multi-year budgets too.
+
 ## How SubQ Savant's long context is used
 
 **Savant does the matching itself.** It is not just writing summaries of matches found by code.
